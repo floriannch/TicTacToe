@@ -1,6 +1,5 @@
 # Tic Tac Toe
 *The classic two-player strategy game, with an optional AI opponent.*
-*A little C# learning project.*
 
 ## Gameplay Showcase
 ```
